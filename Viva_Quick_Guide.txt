@@ -1,0 +1,19 @@
+PROJECT VIVA QUICK GUIDE
+
+What does the project do?
+It is a software prototype showing how environmental and roof-design inputs could be passed into a simple regression model and displayed in a dashboard.
+
+What is the AI/ML part?
+The app fits two linear-regression models using NumPy least squares. The models learn coefficients from the example dataset and estimate a target value.
+
+What data is used?
+A generated synthetic dataset with 600 rows. It is not measured field data.
+
+Can we claim the green roof reduces temperature by the displayed amount?
+No. The displayed difference is illustrative because the data is synthetic. Real measurements and independent validation are needed.
+
+Why Streamlit?
+It allows a Python dashboard with sliders, metrics, tables and charts without needing HTML or JavaScript.
+
+What are the next steps?
+Build a safe stationary test setup, collect calibrated paired measurements, document the dataset, train/test the model, evaluate prediction errors, and obtain qualified engineering review before considering any vehicle application.
